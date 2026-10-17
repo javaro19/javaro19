@@ -11,9 +11,11 @@ Hi! I'm **Mela** - a programmer and creative mind who believes that great code s
   <img src="https://img.shields.io/badge/JavaScript-Proficient-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-Intermediate-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 </p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-Container-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 </p>
 
 <p align="center">
@@ -34,8 +36,8 @@ Hi! I'm **Mela** - a programmer and creative mind who believes that great code s
 - **Frontend:** HTML, CSS, JavaScript
 - **Desktop & Systems:** C++
 - **Scripting:** Python
-- **Databases:** SQL
-- **Tools:** Git
+- **Databases:** SQL (MySQL)
+- **Tools:** Git, Docker
 
 ---
 
