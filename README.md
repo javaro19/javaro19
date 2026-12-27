@@ -34,10 +34,10 @@ Hi! I'm **Mela** - a programmer and creative mind who believes that great code s
 
 ### 🧩 Tech Stack
 - **Frontend:** HTML, CSS, JavaScript
-- **Desktop & Systems:** C++
+- **Desktop & Systems:** C++23
 - **Scripting:** Python
 - **Databases:** SQL (MySQL)
-- **Tools:** Git, Docker
+- **Tools & OS:** Git, Docker, Linux
 
 ---
 
