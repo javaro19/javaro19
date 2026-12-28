@@ -10,12 +10,14 @@ Hi! I'm **Mela** - a programmer and creative mind who believes that great code s
   <img src="https://img.shields.io/badge/C++-Proficient-00599C?style=for-the-badge&labelColor=24292f&logo=c%2B%2B&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-Proficient-F7DF1E?style=for-the-badge&labelColor=24292f&logo=javascript&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-Intermediate-3776AB?style=for-the-badge&labelColor=24292f&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge&labelColor=24292f&logo=mysql&logoColor=white"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge&labelColor=24292f&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&labelColor=24292f&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-Container-2496ED?style=for-the-badge&labelColor=24292f&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bash-Scripting-4EAA25?style=for-the-badge&labelColor=24292f&logo=gnubash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-System-FCC624?style=for-the-badge&labelColor=24292f&logo=linux&logoColor=white"/>
 </p>
 
 <p align="center">
@@ -28,14 +30,14 @@ Hi! I'm **Mela** - a programmer and creative mind who believes that great code s
 
 ### 👩‍💼 Experience
 
-- **Co-founder & C.E.O** of *ShizWare* - an indie dev studio I co-created and led for **2 years**, driving innovation and managing the full creative process.
+- **Co-founder & CEO** of *ShizWare* - an indie dev studio I co-created and led for **2 years**, driving innovation and managing the full creative process.
 
 ---
 
 ### 🧩 Tech Stack
 - **Frontend:** HTML, CSS, JavaScript
 - **Desktop & Systems:** C++23
-- **Scripting:** Python
+- **Scripting:** Python, Bash
 - **Databases:** SQL (MySQL)
 - **Tools & OS:** Git, Docker, Linux
 
